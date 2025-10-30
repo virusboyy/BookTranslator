@@ -1,0 +1,8 @@
+OpenAIModel:
+  model: "gpt-4o-mini"
+  api_key: "sk-qBM4bc3c35ae9c58c918e6f96b5d585998768ac1209XcQOS"
+  base_url: "https://api.gptsapi.net/v1"
+
+common:
+  book: "test/The_Old_Man_of_the_Sea.pdf"
+  file_format: "pdf"
