@@ -60,3 +60,65 @@ True。
 8   葡萄   紫色      2.00
 20251030 22:02:50 - MainProcess | MainThread | file_writer.save_book_pdf: 45 - DEBUG - pdf原文件路径是：test/test.pdf, 翻译之后的输出文件路径: test/test_translated.pdf
 20251030 22:02:50 - MainProcess | MainThread | file_writer.save_book_pdf: 91 - INFO - pdf文件写入完成！
+20251030 22:05:33 - MainProcess | MainThread | pdf_parser.parse_pdf: 57 - DEBUG - [pdf解析之后的文本内容]：
+Test Data
+This dataset contains two test samples provided by ChatGPT, an AI language model by OpenAI.
+These samples include a markdown table and an English text passage, which can be used to test an
+English-to-Chinese translation software supporting both text and table formats.
+Text testing
+The quick brown fox jumps over the lazy dog. This pangram contains every letter of the English
+alphabet at least once. Pangrams are often used to test fonts, keyboards, and other text-related
+tools. In addition to English, there are pangrams in many other languages. Some pangrams are more
+difficult to construct due to the unique characteristics of the language.
+Table Testing
+20251030 22:05:33 - MainProcess | MainThread | pdf_parser.parse_pdf: 64 - DEBUG - [pdf解析之后的表格内容]：
+[[['Fruit', 'Color', 'Price (USD)'], ['Apple', 'Red', '1.20'], ['Banana', 'Yellow', '0.50'], ['Orange', 'Orange', '0.80'], ['Strawberry', 'Red', '2.50'], ['Blueberry', 'Blue', '3.00'], ['Kiwi', 'Green', '1.00'], ['Mango', 'Orange', '1.50'], ['Grape', 'Purple', '2.00']]]
+20251030 22:05:34 - MainProcess | MainThread | book_translator.translate_book: 39 - DEBUG - 传给大语言模型的提示词为：请翻译成中文：Test Data
+This dataset contains two test samples provided by ChatGPT, an AI language model by OpenAI.
+These samples include a markdown table and an English text passage, which can be used to test an
+English-to-Chinese translation software supporting both text and table formats.
+Text testing
+The quick brown fox jumps over the lazy dog. This pangram contains every letter of the English
+alphabet at least once. Pangrams are often used to test fonts, keyboards, and other text-related
+tools. In addition to English, there are pangrams in many other languages. Some pangrams are more
+difficult to construct due to the unique characteristics of the language.
+Table Testing
+20251030 22:05:45 - MainProcess | MainThread | book_translator.translate_book: 41 - DEBUG - 翻译是否成功的状态为：
+True。
+翻译之后的内容为：
+测试数据  
+该数据集包含由OpenAI的AI语言模型ChatGPT提供的两个测试样本。  
+这些样本包括一个Markdown表格和一段英文文本，可用于测试支持文本和表格格式的英汉翻译软件。  
+
+文本测试  
+敏捷的棕色狐狸跳过懒惰的狗。这个脂肪字包含了每个英文字符至少一次。脂肪字通常用于测试字体、键盘和其他与文本相关的工具。除了英语之外，许多其他语言也有脂肪字。有些脂肪字因语言的独特特性而更难构造。  
+
+表格测试
+20251030 22:05:45 - MainProcess | MainThread | book_translator.translate_book: 39 - DEBUG - 传给大语言模型的提示词为：请翻译成中文，每个元素之间用逗号隔开，以非MarkDown的表格形式返回：
+ [Fruit, Color, Price (USD)] [Apple, Red, 1.20] [Banana, Yellow, 0.50] [Orange, Orange, 0.80] [Strawberry, Red, 2.50] [Blueberry, Blue, 3.00] [Kiwi, Green, 1.00] [Mango, Orange, 1.50] [Grape, Purple, 2.00]
+20251030 22:05:47 - MainProcess | MainThread | book_translator.translate_book: 41 - DEBUG - 翻译是否成功的状态为：
+True。
+翻译之后的内容为：
+水果, 颜色, 价格 (美元)  
+苹果, 红色, 1.20  
+香蕉, 黄色, 0.50  
+橙子, 橙色, 0.80  
+草莓, 红色, 2.50  
+蓝莓, 蓝色, 3.00  
+猕猴桃, 绿色, 1.00  
+芒果, 橙色, 1.50  
+葡萄, 紫色, 2.00
+20251030 22:05:47 - MainProcess | MainThread | content.set_translation: 80 - DEBUG - [['水果', ' 颜色', ' 价格 (美元)'], ['苹果', ' 红色', ' 1.20'], ['香蕉', ' 黄色', ' 0.50'], ['橙子', ' 橙色', ' 0.80'], ['草莓', ' 红色', ' 2.50'], ['蓝莓', ' 蓝色', ' 3.00'], ['猕猴桃', ' 绿色', ' 1.00'], ['芒果', ' 橙色', ' 1.50'], ['葡萄', ' 紫色', ' 2.00']]
+20251030 22:05:47 - MainProcess | MainThread | content.set_translation: 83 - DEBUG - 处理成DataFrame数据：
+     0    1         2
+0   水果   颜色   价格 (美元)
+1   苹果   红色      1.20
+2   香蕉   黄色      0.50
+3   橙子   橙色      0.80
+4   草莓   红色      2.50
+5   蓝莓   蓝色      3.00
+6  猕猴桃   绿色      1.00
+7   芒果   橙色      1.50
+8   葡萄   紫色      2.00
+20251030 22:05:47 - MainProcess | MainThread | file_writer.save_book_pdf: 45 - DEBUG - pdf原文件路径是：test/test.pdf, 翻译之后的输出文件路径: test/test_translated.pdf
+20251030 22:05:47 - MainProcess | MainThread | file_writer.save_book_pdf: 91 - INFO - pdf文件写入完成！
