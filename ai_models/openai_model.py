@@ -1,9 +1,6 @@
 import time
-from gettext import translation
-
 import openai
 from openai import OpenAI
-
 from ai_models.model import Model
 from utils.log_utils import log
 
@@ -21,7 +18,7 @@ class OpenAIModel(Model):
         :param prompt:
         :return:
         """
-        count = 0 # 记录调用次数
+        count = 0  # 记录调用次数
         while count < 3:
             try:
                 resp = self.client.chat.completions.create(
