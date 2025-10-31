@@ -38,4 +38,4 @@ if __name__ == '__main__':
         pass # 如果需要翻译其他格式的书籍需要创建另外的对象即可
 
     # 进行书籍翻译
-    translator.translate_book(file_path, file_format)
+    translator.translate_book(file_path, file_format, '中文','translated_file')

@@ -4,5 +4,5 @@ OpenAIModel:
   base_url: "https://api.gptsapi.net/v1"
 
 common:
-  book: "test/test.pdf"
+  book: "original_file/test.pdf"
   file_format: "pdf"
